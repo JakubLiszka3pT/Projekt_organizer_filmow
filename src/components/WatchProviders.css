@@ -1,0 +1,23 @@
+.watch-providers {
+    background-color: #191c24;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.provider {
+    text-align: center;
+}
+
+.provider img {
+    width: 65px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.provider p {
+    font-size: 14px;
+}
+
+.watch-providers small {
+    color: #9ca3af;
+}
