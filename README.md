@@ -89,11 +89,11 @@ Na Vercelu klucz API jest ustawiony w zmiennych środowiskowych projektu. Plik `
 
 ### Strona główna
 
-![Strona główna MovieList](movielist\src\docs\screenshot\Home.png)
+![Strona główna MovieList](src/docs/screenshot/Home.png)
 
 ### Lista filmów z filtrem gatunków
 
-![Katalog filmów z filtrem gatunków](movielist\src\docs\screenshot\Movies.png)
+![Katalog filmów z filtrem gatunków](src/docs/screenshot/Movies.png)
 
 ## Struktura projektu
 
